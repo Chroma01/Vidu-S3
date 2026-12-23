@@ -58,6 +58,23 @@ The repository includes inference code, a direction service, a browser client, e
 
 ![For Avatar and Editing, the Pro or Mini backbone feeds the task-specific refiner. The VAE decodes the refined latents into video frames.](assets/vidu-s3-backbone-refiner.png)
 
+## Prompting Guidelines
+
+**Prompt Enhancement plays a critical role in the generation quality and controllability of Vidu S3.** It transforms user instructions into detailed, structured prompts that help the video models better capture the intended actions, visual details, and editing requirements.
+
+If the results do not meet your expectations, we recommend refining the prompts or optimizing the prompt enhancement process as a first step.
+
+We encourage developers to adapt the provided guidelines or design their own prompt enhancement workflows to achieve better results tailored to their specific applications.
+
+### Avatar
+
+- **[Real-time Prompt Generation](director/recap/)** — S3-Director dynamically generates video prompts based on spoken instructions, conversational context, character states, and reference images to guide character actions, expressions, and camera movements.
+- **[Prompt Writing Guidelines](.agents/skills/s3-avatar-prompt-writing/SKILL.md)** — Learn how to structure video prompts, plan motion sequences, maintain temporal continuity, and introduce reference images at specific times.
+
+### Editing
+
+- **[Prompt Writing Guidelines](.agents/skills/s3-editing-prompt-writing/SKILL.md)** — Learn how to specify editing targets, use reference images, combine multiple edits, and preserve the original motion and unedited content of the source video.
+
 ## Quick start
 
 <table>
